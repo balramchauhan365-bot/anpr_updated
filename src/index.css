@@ -1222,17 +1222,278 @@ body::after {
     overflow-x:hidden !important;
   }
 }
-.app-shell{
-  display:flex;
+
+/* PREMIUM LOGIN FIX */
+
+.login-right{
   min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding:40px;
 }
 
-.sidebar{
-  width:280px;
-  flex-shrink:0;
+.login-form-card{
+  width:100%;
+  max-width:520px !important;
+  padding:40px !important;
+  border-radius:20px !important;
+  background:rgba(15,20,30,0.92) !important;
+  border:1px solid rgba(255,255,255,0.12) !important;
+  box-shadow:0 20px 60px rgba(0,0,0,.45);
 }
 
-.main-content{
-  flex:1;
-  min-width:0;
+.login-form-title{
+  text-align:center;
+  font-size:38px !important;
+  margin-bottom:12px !important;
+  letter-spacing:1px !important;
+}
+
+.login-form-sub{
+  text-align:center;
+  margin-bottom:35px !important;
+  font-size:14px !important;
+}
+
+.login-form{
+  gap:24px !important;
+}
+
+.input-group{
+  gap:10px !important;
+}
+
+.lux-input{
+  height:56px !important;
+  font-size:15px !important;
+  border-radius:10px !important;
+}
+
+.login-submit{
+  height:58px !important;
+  border-radius:12px !important;
+  font-size:16px !important;
+  margin-top:10px;
+}
+
+.login-error{
+  margin-bottom:10px;
+}
+
+@media(max-width:900px){
+
+  .login-right{
+    padding:20px;
+  }
+
+  .login-form-card{
+    max-width:420px !important;
+    padding:28px !important;
+  }
+
+  .login-form-title{
+    font-size:30px !important;
+  }
+}
+/* =========================================
+   COMPLETE RESPONSIVE SYSTEM
+========================================= */
+
+/* Tablet */
+@media screen and (max-width: 1024px){
+
+  .page-body{
+    padding:20px;
+  }
+
+  .stat-grid{
+    grid-template-columns:repeat(2,1fr);
+  }
+
+  .navbar{
+    padding:0 20px;
+  }
+
+}
+
+/* Mobile */
+@media screen and (max-width:768px){
+
+  :root{
+    --navbar-h:60px;
+  }
+
+  .app-shell{
+    display:block;
+  }
+
+  .sidebar{
+    display:none !important;
+  }
+
+  .main-content{
+    margin-left:0 !important;
+    width:100% !important;
+    max-width:100% !important;
+  }
+
+  .navbar{
+    left:0 !important;
+    width:100% !important;
+    padding:0 12px !important;
+  }
+
+  .navbar-left{
+    gap:8px;
+  }
+
+  .navbar-right{
+    gap:8px;
+  }
+
+  .navbar-clock{
+    display:none;
+  }
+
+  .page-title{
+    font-size:12px;
+    letter-spacing:1px;
+  }
+
+  .page-body{
+    padding:12px;
+    margin-top:var(--navbar-h);
+  }
+
+  .stat-grid{
+    grid-template-columns:1fr !important;
+    gap:12px;
+  }
+
+  .stat-card{
+    padding:16px;
+  }
+
+  .stat-value{
+    font-size:26px;
+  }
+
+  .glass-panel{
+    width:100%;
+    overflow:hidden;
+  }
+
+  .panel-header{
+    flex-direction:column;
+    align-items:flex-start;
+    gap:10px;
+    padding:16px;
+  }
+
+  .panel-body{
+    padding:16px;
+  }
+
+  .filter-bar{
+    flex-direction:column;
+    align-items:stretch;
+  }
+
+  .search-wrap{
+    width:100%;
+  }
+
+  .lux-input,
+  .lux-select,
+  .btn{
+    width:100%;
+  }
+
+  .btn{
+    justify-content:center;
+  }
+
+  .pagination{
+    flex-direction:column;
+    gap:10px;
+  }
+
+  .section-header{
+    flex-direction:column;
+    align-items:flex-start;
+    gap:10px;
+  }
+
+  .lux-table-wrap{
+    overflow-x:auto;
+  }
+
+  .lux-table{
+    min-width:700px;
+  }
+
+  .vehicle-card{
+    padding:15px;
+  }
+
+  /* Login */
+
+  .login-page{
+    display:flex;
+    flex-direction:column;
+  }
+
+  .login-left{
+    display:none;
+  }
+
+  .login-right{
+    width:100%;
+    min-height:100vh;
+    padding:20px;
+  }
+
+  .login-form-card{
+    width:100%;
+    max-width:100%;
+  }
+
+}
+
+/* Small Mobile */
+@media screen and (max-width:480px){
+
+  .page-body{
+    padding:10px;
+  }
+
+  .stat-card{
+    padding:14px;
+  }
+
+  .stat-value{
+    font-size:22px;
+  }
+
+  .navbar-icon-btn{
+    width:32px;
+    height:32px;
+    font-size:14px;
+  }
+
+  .panel-title{
+    font-size:11px;
+  }
+
+  .badge{
+    font-size:10px;
+    padding:3px 8px;
+  }
+
+  .plate{
+    transform:scale(.9);
+    transform-origin:left center;
+  }
+
 }
